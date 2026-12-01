@@ -1,14 +1,14 @@
 {
   "source": "uae",
   "updated": 1793491200000,
-  "stale": false,
+  "stale": true,
   "prices": [
     {
       "id": "diesel",
       "price": 4.75,
       "prev": 4.8,
       "live": false,
-      "label": "UAE retail price · November 2026",
+      "label": "Last published UAE price · November 2026",
       "sourceUrl": "https://www.wam.ae/en/article/17i2n96-uae-fuel-prices-for-november-2026-announced"
     },
     {
